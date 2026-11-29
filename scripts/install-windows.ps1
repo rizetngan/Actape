@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Rizet Ngan
+# SPDX-License-Identifier: MPL-2.0
 # Install Actape from the latest stable GitHub Release.
 # For a verification-only run: .\install-windows.ps1 -DownloadOnly
 param([switch]$DownloadOnly)
