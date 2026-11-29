@@ -15,13 +15,19 @@
 </div>
 
 <p align="center">
-<img src="docs/windows-preview.png" width="94%" alt="Actape native Windows interface">
-<br><sub>Native Windows interface</sub>
+<img src="docs/actape-workflow.svg" width="100%" alt="Actape mouse and keyboard macro workflow: record, edit, bind a trigger and replay">
+</p>
+
+<p align="center">
+<img src="docs/windows-preview.png" width="94%" alt="Actape Windows v1.1.0 native interface showing macro list, recording, trigger mode and step editor">
+<br><sub>Actual Windows v1.1.0 interface preview · Macro management and recording entry point</sub>
 </p>
 
 Actape is a native macro utility for macOS and Windows. Record repetitive mouse and keyboard actions, edit them as steps, assign a mouse side button, single keyboard key, or shortcut chord to trigger playback. **One lightweight app for recording, editing, triggering, and playback—without a separate mouse-remapping utility.**
 
 ## Features
+
+[Mouse-button trigger guide](docs/MOUSE_BUTTON_TRIGGER.md) · [Keyboard and action-step editor guide](docs/KEY_ACTION_EDITOR.md)
 
 - **Quick recording:** Capture system-wide mouse clicks, drags, scrolling, and keyboard input.
 - **Quick step entry:** Add an action by recording it, entering text, or adding a wait; edit any step afterwards.
