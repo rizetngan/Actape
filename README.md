@@ -15,13 +15,19 @@
 </div>
 
 <p align="center">
-<img src="docs/windows-preview.png" width="94%" alt="Actape Windows 原生界面">
-<br><sub>Windows 原生界面示意</sub>
+<img src="docs/actape-workflow.svg" width="100%" alt="Actape 鼠标与键盘宏：录制、编辑、绑定触发键、执行回放">
+</p>
+
+<p align="center">
+<img src="docs/windows-preview.png" width="94%" alt="Actape Windows v1.1.0 原生界面，展示宏列表、录制、触发方式和步骤编辑区域">
+<br><sub>Windows v1.1.0 实际界面预览 · 当前截图展示宏管理与录制入口</sub>
 </p>
 
 Actape 是一款面向 macOS 与 Windows 的原生宏工具。把重复的鼠标与键盘操作录下来、编辑步骤，再用鼠标侧键、键盘单键或快捷键组合随时触发。**一个轻量 App 完成录制、编辑、触发和回放，不需要额外安装鼠标映射软件。**
 
 ## 功能
+
+[鼠标侧键触发说明](docs/MOUSE_BUTTON_TRIGGER.md) · [键盘与操作步骤编辑说明](docs/KEY_ACTION_EDITOR.md)
 
 - **随手录制**：系统级捕获鼠标点击、拖动、滚动和键盘操作。
 - **操作录入**：新增步骤只需选择「录入操作 / 输入文字 / 等待」；同时保留精细的步骤编辑。
