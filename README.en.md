@@ -6,7 +6,7 @@
 
 **A lightweight, ready-when-you-need-it mouse and keyboard macro tool.**
 
-[![macOS CI](https://github.com/rizetngan/Actape/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/build.yml) [![Windows CI](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml) ![License](https://img.shields.io/badge/License-MIT-green) ![Release](https://img.shields.io/github/v/release/rizetngan/Actape?label=release)
+[![macOS CI](https://github.com/rizetngan/Actape/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/build.yml) [![Windows CI](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml) ![macOS license: MIT](https://img.shields.io/badge/macOS-MIT-blue) ![Windows license: MPL-2.0](https://img.shields.io/badge/Windows-MPL--2.0-blue) ![Release](https://img.shields.io/github/v/release/rizetngan/Actape?label=release)
 
 [简体中文](README.md) · English
 
@@ -171,8 +171,6 @@ Some mouse vendors translate side buttons into keyboard events or do not emit st
 
 ## Credits and license
 
-The original macOS implementation is based on [illixion/MacroBot](https://github.com/illixion/MacroBot) (MIT). The Windows version is an independent native implementation. Thanks to the upstream author and open-source community.
+The original macOS implementation is based on [illixion/MacroBot](https://github.com/illixion/MacroBot) (MIT); its upstream copyright and root [MIT License](LICENSE) are retained. The independent native Windows implementation and Windows installer are licensed under [MPL-2.0](Windows/Actape.Windows/LICENSE) and maintained by Rizet Ngan. Original documentation text and explanatory diagrams are licensed under [CC BY 4.0](CONTENT-LICENSE); screenshots, icons and brand assets are excluded. The v1.1.0 release and earlier versions retain their original MIT terms.
 
-Actape is maintained by [rizetngan](https://github.com/rizetngan). Upstream MIT copyright and license terms are retained.
-
-[MIT License](LICENSE) · [Report an issue](https://github.com/rizetngan/Actape/issues)
+[macOS MIT License](LICENSE) · [Windows MPL-2.0](Windows/Actape.Windows/LICENSE) · [Report an issue](https://github.com/rizetngan/Actape/issues)
