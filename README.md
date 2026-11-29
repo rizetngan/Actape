@@ -6,7 +6,7 @@
 
 **随录随用的轻量化鼠标与键盘宏工具**
 
-[![macOS CI](https://github.com/rizetngan/Actape/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/build.yml) [![Windows CI](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml) ![License](https://img.shields.io/badge/License-MIT-green) ![Release](https://img.shields.io/github/v/release/rizetngan/Actape?label=release)
+[![macOS CI](https://github.com/rizetngan/Actape/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/build.yml) [![Windows CI](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml/badge.svg?branch=main)](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml) ![macOS license: MIT](https://img.shields.io/badge/macOS-MIT-blue) ![Windows license: MPL-2.0](https://img.shields.io/badge/Windows-MPL--2.0-blue) ![Release](https://img.shields.io/github/v/release/rizetngan/Actape?label=release)
 
 简体中文 · [English](README.en.md)
 
@@ -171,8 +171,6 @@ macOS 更换了独立 Bundle Identifier，升级后首次使用需要重新授�
 
 ## 致谢与许可
 
-macOS 原始实现基于 [illixion/MacroBot](https://github.com/illixion/MacroBot)（MIT）继续开发；Windows 版本为独立的原生实现。感谢上游作者及开源社区。
+macOS 原始实现基于 [illixion/MacroBot](https://github.com/illixion/MacroBot)（MIT）继续开发，保留上游版权与根目录 [MIT License](LICENSE)。Windows 版本为独立原生实现，源代码及 Windows 安装脚本采用 [MPL-2.0](Windows/Actape.Windows/LICENSE)，由 Rizet Ngan 维护。原创文档文字与说明性图示采用 [CC BY 4.0](CONTENT-LICENSE)，截图、图标和品牌素材不在该授权范围内。v1.1.0 及此前发布版本仍按原 MIT 条款授权。
 
-Actape 由 [rizetngan](https://github.com/rizetngan) 维护。项目保留上游 MIT 版权与许可要求。
-
-[MIT License](LICENSE) · [问题反馈](https://github.com/rizetngan/Actape/issues)
+[macOS MIT License](LICENSE) · [Windows MPL-2.0](Windows/Actape.Windows/LICENSE) · [问题反馈](https://github.com/rizetngan/Actape/issues)
