@@ -171,6 +171,6 @@ Some mouse vendors translate side buttons into keyboard events or do not emit st
 
 ## Credits and license
 
-The original macOS implementation is based on [illixion/MacroBot](https://github.com/illixion/MacroBot) (MIT); its upstream copyright and root [MIT License](LICENSE) are retained. The independent native Windows implementation and Windows installer are licensed under [MPL-2.0](Windows/Actape.Windows/LICENSE) and maintained by Rizet Ngan. Original documentation text and explanatory diagrams are licensed under [CC BY 4.0](CONTENT-LICENSE); screenshots, icons and brand assets are excluded. The v1.1.0 release and earlier versions retain their original MIT terms.
+The original macOS implementation is based on [illixion/MacroBot](https://github.com/illixion/MacroBot) (MIT); its upstream copyright and root [MIT License](LICENSE) are retained. The independent native Windows implementation and Windows installer are licensed under [MPL-2.0](Windows/Actape.Windows/LICENSE) and maintained by Rizet Ngan. Original documentation text and explanatory diagrams are licensed under [CC BY 4.0](CONTENT-LICENSE); screenshots, icons and brand assets are excluded; see [ASSET-RIGHTS.md](ASSET-RIGHTS.md). The v1.1.0 release and earlier versions retain their original MIT terms.
 
 [macOS MIT License](LICENSE) · [Windows MPL-2.0](Windows/Actape.Windows/LICENSE) · [Report an issue](https://github.com/rizetngan/Actape/issues)
