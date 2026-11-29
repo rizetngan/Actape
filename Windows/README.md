@@ -76,4 +76,4 @@ dotnet publish Windows/Actape.Windows/Actape.Windows.csproj -c Release -r win-x6
 
 ## 项目来源与许可
 
-macOS 原始实现基于 [illixion/MacroBot](https://github.com/illixion/MacroBot)（MIT）；Windows 版本为独立实现。上游版权及 [MIT License](../LICENSE) 保留。
+Windows 版本是独立原生实现，源代码及 Windows 安装脚本采用 [MPL-2.0](Actape.Windows/LICENSE)，版权归 Rizet Ngan。仓库根目录的 [MIT License](../LICENSE) 保留用于 macOS 上游实现；v1.1.0 及此前发布版本仍按原 MIT 条款授权。
