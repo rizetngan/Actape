@@ -72,6 +72,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
     private readonly HashSet<int> _shortcutDown = [];
     private WinForms.NotifyIcon? _tray;
     private bool _exitRequested;
+    private ReleaseUpdates? _updates;
     private bool _enabled = true;
     private bool _capturingTrigger;
     private SideButton _captureReleasePending = SideButton.None;
@@ -148,6 +149,14 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         MacroList.SelectedIndex = 0;
 
         ConfigureTray();
+        _updates = new ReleaseUpdates("rizetngan/Actape","Actape",tag=>"Actape-Windows-"+tag+"-win-x64.zip",
+            ()=> !_exitRequested && !_recorder.IsRecording && !_player.IsRunning && _countdown is null,
+            file => {
+                _repository.Save(Macros);
+                WindowsUpdateInstaller.Start(file);
+                ExitApp();
+                return Task.CompletedTask;
+            });
         _initialized = true;
         UpdateMacroUI();
         Loaded += (_, _) =>
@@ -965,6 +974,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         menu.Items.Add("启用 / 暂停宏", null, (_, _) =>
             Dispatcher.Invoke(() => EnableCheck.IsChecked = EnableCheck.IsChecked != true));
         menu.Items.Add("停止当前执行", null, (_, _) => Dispatcher.Invoke(() => _player.Stop()));
+        menu.Items.Add("Check for Updates", null, async (_, _) => { if (_updates is not null) await _updates.CheckAsync(true); });
         menu.Items.Add(new WinForms.ToolStripSeparator());
         menu.Items.Add("退出 Actape", null, (_, _) => Dispatcher.Invoke(ExitApp));
         _tray.ContextMenuStrip = menu;

@@ -5,6 +5,7 @@ import Carbon.HIToolbox
 struct ActapeApp: App {
     @StateObject private var store = MacroStore()
     @StateObject private var hotkeys = HotkeyPreferences()
+    @StateObject private var updates = ReleaseUpdateController()
 
     var body: some Scene {
         WindowGroup {
@@ -12,11 +13,15 @@ struct ActapeApp: App {
                 .environmentObject(store)
                 .environmentObject(hotkeys)
                 .onAppear { applyHotkeys() }
+                .task { await updates.start(isIdle: { !store.isRecording && !store.isPlaying }) }
                 .onChange(of: hotkeys.record) { applyHotkeys() }
                 .onChange(of: hotkeys.play) { applyHotkeys() }
         }
         .windowToolbarStyle(.unified)
         .commands {
+            CommandGroup(after: .appInfo) {
+                Button("Check for Updates") { Task { await updates.check(manual: true, isIdle: { !store.isRecording && !store.isPlaying }) } }
+            }
             CommandGroup(replacing: .newItem) {
                 Button("新建宏") { store.addMacro() }
                     .keyboardShortcut("n", modifiers: [.command])

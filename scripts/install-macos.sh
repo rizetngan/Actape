@@ -12,6 +12,10 @@ repo="rizetngan/Actape"
 echo "Checking the latest stable GitHub release..."
 latest="$(curl --http1.1 -fLsS --retry 1 --connect-timeout 12 --max-time 45 -o /dev/null -w '%{url_effective}' "https://github.com/$repo/releases/latest")"
 tag="${latest##*/}"
+if [[ "${1:-}" == "--version" && "$2" != "$tag" ]]; then
+  echo "Stable release changed; check for updates again." >&2
+  exit 1
+fi
 if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
   echo "Could not resolve a stable release tag: $tag" >&2
   exit 1
@@ -45,9 +49,16 @@ if [[ -z "$app" || ! -d "$app/Contents" ]]; then
   exit 1
 fi
 
+codesign --verify --deep --strict "$app"
 if [[ "${1:-}" == "--download-only" ]]; then
   echo "Verification complete; no application was installed."
   exit 0
+fi
+if [[ "${1:-}" == "--version" ]]; then
+  for i in $(seq 1 45); do
+    if ! kill -0 "$3" 2>/dev/null; then break; fi
+    sleep 1
+  done
 fi
 if pgrep -x Actape >/dev/null; then
   echo "Please quit Actape before upgrading, then rerun this command." >&2
