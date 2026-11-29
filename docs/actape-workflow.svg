@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+<title id="title">Actape — record, edit, bind and replay mouse and keyboard macros</title>
+<desc id="desc">A four-step workflow diagram for recording input, editing macro steps, binding a trigger and replaying or looping the macro.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f9fd"/><stop offset="1" stop-color="#e8efff"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f83f1"/><stop offset="1" stop-color="#2858d8"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#243b70" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1280" height="640" rx="28" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="72" y="82" fill="#4265b5" font-size="14" font-weight="700" letter-spacing="4">MOUSE &amp; KEYBOARD AUTOMATION</text>
+  <text x="72" y="150" fill="#14213d" font-size="58" font-weight="750" letter-spacing="-2">Actape</text>
+  <text x="76" y="194" fill="#52627e" font-size="23">Record once. Refine the steps. Trigger whenever you need.</text>
+  <text x="76" y="230" fill="#7a8aa5" font-size="16">A lightweight native macro tool for macOS and Windows.</text>
+  <g transform="translate(72 296)">
+    <g filter="url(#shadow)">
+      <rect width="254" height="218" rx="18" fill="#fff" stroke="#d9e3f4"/>
+      <circle cx="38" cy="38" r="20" fill="#e8efff"/><text x="38" y="44" text-anchor="middle" fill="#2858d8" font-size="16" font-weight="700">01</text>
+      <rect x="87" y="26" width="44" height="65" rx="21" fill="#edf2ff" stroke="#557ee0" stroke-width="2"/>
+      <path d="M109 28V54" stroke="#557ee0" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="109" cy="54" r="5" fill="#557ee0"/>
+      <text x="26" y="130" fill="#1e2d4b" font-size="22" font-weight="700">Record</text>
+      <text x="26" y="160" fill="#71809b" font-size="14">Capture mouse clicks, drags,</text>
+      <text x="26" y="181" fill="#71809b" font-size="14">scrolling and keyboard input.</text>
+    </g>
+    <path d="M264 109H294" stroke="#7694d9" stroke-width="3" stroke-linecap="round"/><path d="M286 101L296 109L286 117" fill="none" stroke="#7694d9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(304 0)" filter="url(#shadow)">
+      <rect width="254" height="218" rx="18" fill="#fff" stroke="#d9e3f4"/>
+      <circle cx="38" cy="38" r="20" fill="#e8efff"/><text x="38" y="44" text-anchor="middle" fill="#2858d8" font-size="16" font-weight="700">02</text>
+      <rect x="82" y="25" width="82" height="68" rx="9" fill="#eef3ff" stroke="#557ee0" stroke-width="2"/>
+      <path d="M96 43H150M96 58H141M96 73H133" stroke="#557ee0" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="154" cy="77" r="13" fill="#2858d8"/><path d="M149 77L153 81L160 72" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="26" y="130" fill="#1e2d4b" font-size="22" font-weight="700">Edit</text>
+      <text x="26" y="160" fill="#71809b" font-size="14">Adjust order, coordinates,</text>
+      <text x="26" y="181" fill="#71809b" font-size="14">delays, text and key steps.</text>
+    </g>
+    <path d="M568 109H598" stroke="#7694d9" stroke-width="3" stroke-linecap="round"/><path d="M590 101L600 109L590 117" fill="none" stroke="#7694d9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(608 0)" filter="url(#shadow)">
+      <rect width="254" height="218" rx="18" fill="#fff" stroke="#d9e3f4"/>
+      <circle cx="38" cy="38" r="20" fill="#e8efff"/><text x="38" y="44" text-anchor="middle" fill="#2858d8" font-size="16" font-weight="700">03</text>
+      <rect x="78" y="32" width="104" height="54" rx="12" fill="#edf2ff" stroke="#557ee0" stroke-width="2"/>
+      <g fill="#557ee0"><rect x="88" y="43" width="12" height="12" rx="3"/><rect x="105" y="43" width="12" height="12" rx="3"/><rect x="122" y="43" width="12" height="12" rx="3"/><rect x="139" y="43" width="12" height="12" rx="3"/><rect x="156" y="43" width="12" height="12" rx="3"/></g>
+      <path d="M100 70H160" stroke="#9db3ec" stroke-width="4" stroke-linecap="round"/>
+      <text x="26" y="130" fill="#1e2d4b" font-size="22" font-weight="700">Bind</text>
+      <text x="26" y="160" fill="#71809b" font-size="14">Assign a mouse side button,</text>
+      <text x="26" y="181" fill="#71809b" font-size="14">key or shortcut combination.</text>
+    </g>
+    <path d="M872 109H902" stroke="#7694d9" stroke-width="3" stroke-linecap="round"/><path d="M894 101L904 109L894 117" fill="none" stroke="#7694d9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(912 0)" filter="url(#shadow)">
+      <rect width="254" height="218" rx="18" fill="#fff" stroke="#d9e3f4"/>
+      <circle cx="38" cy="38" r="20" fill="#e8efff"/><text x="38" y="44" text-anchor="middle" fill="#2858d8" font-size="16" font-weight="700">04</text>
+      <circle cx="126" cy="59" r="35" fill="url(#blue)"/>
+      <path d="M117 42L142 59L117 76Z" fill="#fff"/>
+      <path d="M165 40C183 54 183 70 165 84" fill="none" stroke="#557ee0" stroke-width="3" stroke-linecap="round"/>
+      <text x="26" y="130" fill="#1e2d4b" font-size="22" font-weight="700">Replay</text>
+      <text x="26" y="160" fill="#71809b" font-size="14">Run once or loop while held;</text>
+      <text x="26" y="181" fill="#71809b" font-size="14">release the trigger to stop.</text>
+    </g>
+  </g>
+  <rect x="72" y="552" width="1136" height="1" fill="#cfdaed"/>
+  <text x="74" y="588" fill="#7b8aa4" font-size="13" letter-spacing="2">ONE APP · ONE MACRO LIBRARY · TWO NATIVE PLATFORMS</text>
+  <text x="1206" y="588" text-anchor="end" fill="#557ee0" font-size="14" font-weight="700">ACTAPE 1.1.0</text>
+</g>
+</svg>
