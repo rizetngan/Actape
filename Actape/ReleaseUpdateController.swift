@@ -1,10 +1,11 @@
 import AppKit
 import SwiftUI
+import Combine
 
 @MainActor
 final class ReleaseUpdateController: ObservableObject {
     private var started = false
-    private var checking = false
+    @Published private var checking = false
     private var notified = ""
     private struct Asset: Decodable { let name: String }
     private struct Release: Decodable { let tag_name: String; let draft: Bool; let prerelease: Bool; let assets: [Asset] }

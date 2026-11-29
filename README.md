@@ -66,7 +66,7 @@ Windows 版已完成编译、独立 EXE 启动、界面检查及用户实机验�
 
 ## 下载安装
 
-**Actape v1.2.0 已正式发布。** 下载安装包请前往 [GitHub Releases](https://github.com/rizetngan/Actape/releases/tag/v1.2.0)。
+**Actape v1.2.1 已正式发布。** 下载安装包请前往 [GitHub Releases](https://github.com/rizetngan/Actape/releases/tag/v1.2.1)。
 
 - [macOS 构建与发布记录](https://github.com/rizetngan/Actape/actions/workflows/build.yml)
 - [Windows 构建产物](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml)
@@ -120,7 +120,7 @@ https://github.com/rizetngan/Actape
 
 ### macOS
 
-1. 从 [Releases](https://github.com/rizetngan/Actape/releases/tag/v1.2.0) 下载 macOS ZIP，解压后将 Actape.app 放入「应用程序」文件夹。
+1. 从 [Releases](https://github.com/rizetngan/Actape/releases/tag/v1.2.1) 下载 macOS ZIP，解压后将 Actape.app 放入「应用程序」文件夹。
 2. 首次启动后，在「系统设置 → 隐私与安全性」中为 Actape 授予「设备控制和数据访问」或旧版系统中的「辅助功能」权限。
 3. 点击录制，完成操作后停止录制；编辑步骤并测试执行。
 4. 在宏详情中点击触发键，直接按鼠标侧键、键盘单键或组合键完成绑定。
@@ -180,4 +180,4 @@ macOS 原始实现基于 [illixion/MacroBot](https://github.com/illixion/MacroBo
 
 Actape checks stable releases every six hours. Use Check for Updates from the Windows tray or macOS application menu. Confirm the update to download and verify the published package, preserve macros, and restart. macOS installations outside the standard Applications folders use the release page instead. The current ad-hoc signing model can require renewed system permissions; Sparkle and Developer ID signing remain a future enhancement.
 
-> **?????? v1.2.0**???????? 6 ??????????????????????
+> **?????? v1.2.1**???????? 6 ??????????????????????
