@@ -171,6 +171,6 @@ macOS 更换了独立 Bundle Identifier，升级后首次使用需要重新授�
 
 ## 致谢与许可
 
-macOS 原始实现基于 [illixion/MacroBot](https://github.com/illixion/MacroBot)（MIT）继续开发，保留上游版权与根目录 [MIT License](LICENSE)。Windows 版本为独立原生实现，源代码及 Windows 安装脚本采用 [MPL-2.0](Windows/Actape.Windows/LICENSE)，由 Rizet Ngan 维护。原创文档文字与说明性图示采用 [CC BY 4.0](CONTENT-LICENSE)，截图、图标和品牌素材不在该授权范围内。v1.1.0 及此前发布版本仍按原 MIT 条款授权。
+macOS 原始实现基于 [illixion/MacroBot](https://github.com/illixion/MacroBot)（MIT）继续开发，保留上游版权与根目录 [MIT License](LICENSE)。Windows 版本为独立原生实现，源代码及 Windows 安装脚本采用 [MPL-2.0](Windows/Actape.Windows/LICENSE)，由 Rizet Ngan 维护。原创文档文字与说明性图示采用 [CC BY 4.0](CONTENT-LICENSE)，截图、图标和品牌素材不在该授权范围内，详见 [ASSET-RIGHTS.md](ASSET-RIGHTS.md)。v1.1.0 及此前发布版本仍按原 MIT 条款授权。
 
 [macOS MIT License](LICENSE) · [Windows MPL-2.0](Windows/Actape.Windows/LICENSE) · [问题反馈](https://github.com/rizetngan/Actape/issues)
