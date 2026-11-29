@@ -65,7 +65,13 @@ if pgrep -x Actape >/dev/null; then
   exit 1
 fi
 
-if [[ -d "/Applications/Actape.app" ]]; then
+if [[ "${1:-}" == "--version" ]]; then
+  case "$4" in
+    /Applications/Actape.app|"$HOME/Applications/Actape.app") location="$(dirname "$4")" ;;
+    *) echo "Unsupported application location." >&2; exit 1 ;;
+  esac
+  [[ -w "$location" ]] || { echo "Application location is not writable." >&2; exit 1; }
+elif [[ -d "/Applications/Actape.app" ]]; then
   if [[ ! -w "/Applications" ]]; then
     echo "Actape is already installed in /Applications. Update it manually with administrator approval." >&2
     exit 1

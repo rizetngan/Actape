@@ -66,7 +66,7 @@ final class ReleaseUpdateController: ObservableObject {
             let handle = try FileHandle(forWritingTo: log)
             let process = Process()
             process.executableURL = URL(fileURLWithPath: "/bin/bash")
-            process.arguments = ["-c", "if /bin/bash \"$1\" --version \"$2\" \"$3\"; then :; else /usr/bin/osascript -e 'display alert \"Actape update failed\" message \"See the updater log in the temporary directory.\"'; /usr/bin/open -a Actape; fi", "actape-updater", helper.path, tag, String(ProcessInfo.processInfo.processIdentifier)]
+            process.arguments = ["-c", "if /bin/bash \"$1\" --version \"$2\" \"$3\" \"$4\"; then :; else /usr/bin/osascript -e 'display alert \"Actape update failed\" message \"See the updater log in the temporary directory.\"'; /usr/bin/open -a Actape; fi", "actape-updater", helper.path, tag, String(ProcessInfo.processInfo.processIdentifier), installed]
             process.standardOutput = handle
             process.standardError = handle
             guard isIdle() else { return }

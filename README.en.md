@@ -66,7 +66,7 @@ Windows builds, launches, and user hands-on testing have passed.
 
 ## Download
 
-**Actape v1.1.0 is officially released.** Download installers from [GitHub Releases](https://github.com/rizetngan/Actape/releases/tag/v1.1.0).
+**Actape v1.2.0 is officially released.** Download installers from [GitHub Releases](https://github.com/rizetngan/Actape/releases/tag/v1.2.0).
 
 - [macOS build and release workflow](https://github.com/rizetngan/Actape/actions/workflows/build.yml)
 - [Windows build artifacts](https://github.com/rizetngan/Actape/actions/workflows/windows-build.yml)
@@ -120,7 +120,7 @@ https://github.com/rizetngan/Actape
 
 ### macOS
 
-1. Download the macOS ZIP from [Releases](https://github.com/rizetngan/Actape/releases/tag/v1.1.0), unzip it, and move Actape.app to Applications.
+1. Download the macOS ZIP from [Releases](https://github.com/rizetngan/Actape/releases/tag/v1.2.0), unzip it, and move Actape.app to Applications.
 2. On first launch, grant Actape the required input permission in System Settings → Privacy & Security → Device Control and Data Access (or Accessibility on older macOS versions).
 3. Start recording, perform the actions, then stop. Edit the steps and test playback.
 4. Bind a mouse side button, single key, or shortcut chord in the macro details.
@@ -174,3 +174,5 @@ Some mouse vendors translate side buttons into keyboard events or do not emit st
 The original macOS implementation is based on [illixion/MacroBot](https://github.com/illixion/MacroBot) (MIT); its upstream copyright and root [MIT License](LICENSE) are retained. The independent native Windows implementation and Windows installer are licensed under [MPL-2.0](Windows/Actape.Windows/LICENSE) and maintained by Rizet Ngan. Original documentation text and explanatory diagrams are licensed under [CC BY 4.0](CONTENT-LICENSE); screenshots, icons and brand assets are excluded; see [ASSET-RIGHTS.md](ASSET-RIGHTS.md). The v1.1.0 release and earlier versions retain their original MIT terms.
 
 [macOS MIT License](LICENSE) · [Windows MPL-2.0](Windows/Actape.Windows/LICENSE) · [Report an issue](https://github.com/rizetngan/Actape/issues)
+
+> **Update-enabled v1.2.0**: automatic release checks at startup and every six hours; confirm updates using the platform-specific flow.
